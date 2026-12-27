@@ -2,9 +2,7 @@
 
 ✨ Hi, I'm Ruqayya! 👩‍💻
 💜 Full-Stack Web Developer | Creative Thinker | Tech Enthusiast
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;HTML+%7C+CSS+%7C+JavaScript;Creative+Web+Developer;Turning+Ideas+Into+Reality+%F0%9F%92%9C" />
 
-<img src="https://capsule-render.vercel.app/api?type=blur&color=gradient&height=120&section=header" />
 
 </div>
 
